@@ -1,9 +1,5 @@
-# PitchPulse - সব ফাইল (কপি-পেস্ট)
-
-এই ফাইলটা ব্যবহার করে যেকোনো ফাইল আলাদা করে বানানো যাবে। প্রতিটি সেকশনের শিরোনামই ফাইলের পাথ।
-
-## `.github/workflows/build_apk.yml`
-
+ `.github/workflows/build_apk.yml`
+ 
 ```yaml
 name: Build APK
 
